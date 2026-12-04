@@ -1,5 +1,6 @@
 [build.environment]
-  # Netlify installs hugo-extended, which does not exist for 0.38.2.
+  # Netlify installs hugo-extended via mise; 0.38.2 has no extended build, and
+  # 0.54/0.55 lack it in the checksum file mise verifies (0.56.x has it).
   # Versions after 0.56 change home page .Data.Pages (0.57+) and
   # drop raw HTML in Markdown by default (0.60+), so they need template/config changes.
-  HUGO_VERSION = "0.54.0"
+  HUGO_VERSION = "0.56.3"
